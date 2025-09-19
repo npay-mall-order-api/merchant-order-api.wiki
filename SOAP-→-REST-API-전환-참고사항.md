@@ -1,6 +1,21 @@
-## API 비교
+## 스펙 비교
+| 구분                    | (outdated) SOAP | (new) REST | 문서 |
+|-------------------------|-------------------------------|------|---------------|
+| 사용 기술   | 표준 SOAP 1.1/1.2 | RESTful |  |
+| 응답 형식   | XML | JSON | |
+| 날짜/시간 규격    | ISO 8601 | ISO 8601 | |
+| 오류 코드 |  |  | [문서보기](url) |
+| 요청량 제한 | X | O | [문서보기](url) |
+| 인증 방식 | `AccessCredentialsType` 구조체 사용 | OAuth2 - Client Credentials Grant |  |
 
-| 구분                    | (outdated) SOAP | (new) REST | 비고                                               |
+## 용어 비교
+| 구분                    | (outdated) SOAP | (new) REST | 문서 |
+|-------------------------|-------------------------------|------|---------------|
+| 인증 정보   | `AccessLicense` + `secretKey` | 애플리케이션 `ID` + `시크릿` | |
+
+## 제공 API 비교
+
+| 구분                    | (outdated) SOAP | (new) REST | 비고        |
 |-------------------------|-------------------------------|------|---------------|
 | 주문조회   | GetChangedProductOrderList | 변경 상품 주문 내역 조회       | |
 |           | GetProductOrderInfoList | 상품 주문 상세 내역 조회        | |
