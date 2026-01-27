@@ -4,8 +4,8 @@
 | 사용 기술   | 표준 SOAP 1.1/1.2 | RESTful |  |
 | 응답 형식   | XML | JSON | |
 | 날짜/시간 규격    | ISO 8601 | ISO 8601 | |
-| 오류 코드 |  | 세분화 | 📖 [API 문서 가이드](https://api.pay.naver.com/npay/partner#tag/%EC%A3%BC%EB%AC%B8-%EC%A1%B0%ED%9A%8C) → Responses |
-| 요청량 제한 | X | O | 📖 [API 문서 가이드](https://api.pay.naver.com/npay/partner#section/API/%EC%A0%9C%EC%95%BD-%EC%82%AC%ED%95%AD) |
+| 오류 코드 |  | 세분화 | 📖 [API 문서 가이드](https://sandbox-api.pay.naver.com/npay/partner#tag/%EC%A3%BC%EB%AC%B8-%EC%A1%B0%ED%9A%8C) → Responses |
+| 요청량 제한 | X | O | 📖 [API 문서 가이드](https://sandbox-api.pay.naver.com/npay/partner#section/API/%EC%A0%9C%EC%95%BD-%EC%82%AC%ED%95%AD) |
 | 인증 방식 | `AccessCredentialsType` 구조체 사용 | OAuth2 - Client Credentials Grant |  |
 
 ## 용어 비교
