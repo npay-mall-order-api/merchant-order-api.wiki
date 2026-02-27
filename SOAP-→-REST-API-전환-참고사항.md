@@ -31,7 +31,7 @@
 ---
 
 ## 스펙 비교
-| 구분                    | (outdated) SOAP | (new) REST | 문서 |
+| 구분                    | ➖(outdated) SOAP | ➕(new) REST | 문서 |
 |-------------------------|-------------------------------|------|---------------|
 | 사용 기술   | 표준 SOAP 1.1/1.2 | RESTful |  |
 | 응답 형식   | XML | JSON | |
@@ -41,7 +41,7 @@
 | 인증 방식 | `AccessCredentialsType` 구조체 사용 | OAuth2 - Client Credentials Grant |  |
 
 ## 용어 비교
-| 구분                    | (outdated) SOAP | (new) REST | 문서 |
+| 구분                    | ➖(outdated) SOAP | ➕(new) REST | 문서 |
 |-------------------------|-------------------------------|------|---------------|
 | 인증 정보   | `AccessLicense` + `secretKey` | 애플리케이션 `ID` + `시크릿` | |
 
