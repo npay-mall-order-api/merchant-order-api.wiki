@@ -73,9 +73,9 @@
 |-------------------------|-------------------------------|------|---------------|
 | 주문조회   | GetChangedProductOrderList | 변경 상품 주문 내역 조회       | |
 |           | GetProductOrderInfoList | 상품 주문 상세 내역 조회        | |
-|           | GetProductOrderIDList | 상품 주문 번호 목록 조회        | ✨신규 제공 |
+|           | GetProductOrderIDList | 상품 주문 번호 목록 조회        |  |
 |           | GetMigratedProductOrderList|         | fade-out |
-|           | - | 조건형 상품 주문 상세 내역 조회 | |
+|           | - | 조건형 상품 주문 상세 내역 조회 |✨신규 제공 |
 | 발주/발송  | PlaceProductOrder | 발주 확인 처리                 | |
 |           | DelayProductOrder | 발송 지연 처리                 | |
 |           | ShipProductOrder | 발송 처리                      | |
